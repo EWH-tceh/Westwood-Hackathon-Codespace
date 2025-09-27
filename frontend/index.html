@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EduForum</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Full-width header -->
+  <header>
+    <div class="header-content">
+      <h1>EduForum</h1>
+      <p>A place for certified educators to share and grow together</p>
+    </div>
+  </header>
+
+  <!-- Navigation inside wrapper -->
+  <div class="wrapper">
+    <nav>
+      <div class="nav-left">
+        <button onclick="navigate('index.html')">Home</button>
+        <button onclick="navigate('forum.html')">Forum</button>
+        <button onclick="navigate('resources.html')">Resources</button>
+      </div>
+      <div class="nav-right">
+        <button onclick="navigate('login.html')">Login</button>
+        <button onclick="navigate('signup.html')">Sign Up</button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="intro">
+        <h2>Welcome to EduForum</h2>
+        <p>Join a community of educators sharing insights, lesson plans, strategies, and more.</p>
+        <button class="cta-button" onclick="navigate('signup.html')">Get Started</button>
+      </section>
+
+      <section class="subjects">
+        <div class="subject-card" onclick="navigate('social-studies.html')">
+          <h3>Social Studies</h3>
+          <p>Discuss history, civics, geography, and more.</p>
+        </div>
+
+        <div class="subject-card" onclick="navigate('literature.html')">
+          <h3>Literature</h3>
+          <p>Explore novels, poetry, literary analysis, and teaching methods.</p>
+        </div>
+
+        <div class="subject-card" onclick="navigate('stem.html')">
+          <h3>STEM</h3>
+          <p>Share and discover ideas in science, tech, engineering, and math.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Full-width footer -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2025 EduForum. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
